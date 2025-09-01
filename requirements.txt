@@ -1,15 +1,27 @@
-gradio
-numpy
-transformers
-librosa
-soundfile
-tqdm
-soundfile
+# Core dependencies
+gradio==3.50.2
+numpy>=1.21.0,<1.24.0  # Compatible with Python 3.9.6
+torch>=2.0.0  # For Apple Silicon support
+
+# Audio processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+ffmpeg-python==0.2.0
+
+# ML/AI models
+transformers>=4.30.0
+openai-whisper==20231117
+accelerate>=0.20.0  # For better model loading
+
+# Translation
 googletrans==4.0.0-rc1
-openai-whisper
-deep_translator
-nltk
-ffmpeg-python
-requests
-anthropic
-httpx
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.28.0
+urllib3>=1.26.0,<2.0.0  # Compatibility fix
+
+# Optional for better performance on Apple Silicon
+# Uncomment if you have Apple Silicon Mac:
+# tensorflow-metal  # For M1/M2 GPU acceleration (optional)
